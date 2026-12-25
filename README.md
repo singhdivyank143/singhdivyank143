@@ -2,18 +2,6 @@
 
 ### Data Science | Machine Learning | Software Engineering
 
-I'm a B.Tech student passionate about building intelligent systems, developing scalable applications, and applying machine learning to solve real-world problems.
-
-- 🔭 Exploring Data Science, Machine Learning, and Software Engineering.
-- 🌱 Learning Deep Learning, model development, and scalable software systems.
-- 🧠 Interested in AI/ML research, quantitative research, and data-driven solutions.
-- 💻 Working primarily with Python and JavaScript.
-- 👯 Open to collaborating on AI/ML and software development projects.
-- ⚡ Always learning, experimenting, and building.
-
----
-
-### 🛠️ Tech Stack
 
 **Programming Languages**
 
