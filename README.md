@@ -18,33 +18,8 @@
 
 **Frameworks & Tools**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-**📈 [Financial ML Pipeline](https://github.com/singhdivyank143/Financial-ML-Pipeline)**
-
-Financial time-series prediction and experiment tracking using:
-- Linear Regression, MLP, and LSTM models.
-- GPU-accelerated training with PyTorch.
-- MLflow experiment tracking.
-- Interactive Streamlit dashboard.
-
-**🧠 [Brain Tumor Classifier](https://github.com/singhdivyank143/Brain-Tumor-Classifier)**
-
-Deep learning-based classification of brain MRI images into four categories.
-
-**☁️ [CloudPulse](https://github.com/singhdivyank143/CloudPulse-Infrastructure-Monitoring)**
-
-MERN-based infrastructure monitoring application featuring real-time telemetry, incident management, and performance analytics.
-
----
-
-*Always learning. Always building. Always curious.* 🚀
